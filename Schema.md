@@ -1,4 +1,4 @@
-# Users Table
+## Users Table
 
 | Column Name     	|   Type  	| Validations                    	|
 |-----------------	|:-------:	|--------------------------------	|
@@ -12,7 +12,7 @@
 
 ***
 
-# Portfolios Table
+## Portfolios Table
 
 | Column Name  	| Type    	| Validations                    	|
 |--------------	|---------	|--------------------------------	|
@@ -21,7 +21,7 @@
 
 ***
 
-# Stocks Table
+## Stocks Table
 
 | Column Name  	| Type    	| Validations                    	|
 |--------------	|---------	|--------------------------------	|
@@ -31,7 +31,7 @@
 
 ***
 
-# Transactions Table
+## Transactions Table
 
 | Column Name      	| Type     	| Validations                    	|
 |------------------	|----------	|--------------------------------	|
@@ -45,7 +45,7 @@
 
 ***
 
-Watchlist Table
+## Watchlist Table
 
 | Column Name  	| Type    	| Validations            	|
 |--------------	|---------	|------------------------	|
