@@ -18,6 +18,7 @@
 |--------------	|---------	|--------------------------------	|
 | portfolio_id 	| integer 	| not null, unique, (auto index) 	|
 | user_id      	| integer 	| not null, index                	|
+| stock_id      | integer 	| not null, index                	|
 
 ***
 
