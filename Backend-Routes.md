@@ -27,6 +27,8 @@
 * `GET /api/transactions` - returns list of user's transactions (may be filtered for the past 30 days)
 * `POST /api/transactions/:id` - adds buy/sell transactions
 
+***
+
 Note: 
 * Users does not need a GET route
 * Watchlist does not need a show view, it will render `api/stocks/show` view
