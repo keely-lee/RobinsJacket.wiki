@@ -11,8 +11,7 @@
 * `DELETE /api/session` - user logout
 
 ### stocks
-* `GET /api/stocks` - returns popular stocks; also for the stock search feature
-* `GET /api/users/stocks` - returns the stocks owned by the logged in user (filtered by params)
+* `GET /api/stocks` - returns the stocks owned by the logged in user (filtered by params)
 * `GET /api/stocks/:id` - returns selected stock
 * `POST /api/stocks/` - adds a (new) purchased stock to user's list
 * `PATCH /api/stocks/:id` - adds/subtracts previously owned stock on user's list
