@@ -8,7 +8,7 @@
 
 ### Main component (logged out)
 * `/`
-  * `Splash`
+  * `Splash` (features)
 * `/login`
   * `SessionForm`
 * `/signup`
@@ -17,5 +17,10 @@
 ### Main component (logged in)
 * `/`
   * User Home
-* `/users/stocks`
+   * Nav (includes searchbar)
+   * Stock chart
+   * News
+   * Sidebar (displaying watchlist)
+
+* `/portfolio/`
   * 
