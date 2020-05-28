@@ -16,4 +16,6 @@
 
 ### Main component (logged in)
 * `/`
-  * ``
+  * User Home
+* `/users/stocks`
+  * 
