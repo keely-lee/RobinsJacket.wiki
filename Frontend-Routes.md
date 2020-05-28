@@ -20,10 +20,9 @@
   * News
   * Sidebar (displaying watchlist)
 
-* `/stocks/`
- * Portfolio
+* `/stocks/` Portfolio
   * StocksIndex 
 * `/stocks/:id`
- * StocksShow
- * Relevant news
- * Sidebar (buy/sell/userData)
+  * StocksShow
+  * Relevant news
+  * Sidebar (buy/sell/userData)
