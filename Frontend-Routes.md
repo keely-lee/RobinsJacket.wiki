@@ -15,12 +15,15 @@
   * `NewUserForm`
 
 ### Main component (logged in)
-* `/`
-  * User Home
-   * Nav (includes searchbar)
-   * Stock chart
-   * News
-   * Sidebar (displaying watchlist)
+* `/` User Home
+  * Stock chart
+  * News
+  * Sidebar (displaying watchlist)
 
-* `/portfolio/`
-  * 
+* `/stocks/`
+ * Portfolio
+  * StocksIndex 
+* `/stocks/:id`
+ * StocksShow
+ * Relevant news
+ * Sidebar (buy/sell/userData)
