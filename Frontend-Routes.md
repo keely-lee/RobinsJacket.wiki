@@ -1,5 +1,19 @@
-### Frontend Routes
+## Frontend Routes
 
 * Root
-  * App
-* * * NavBar
+ * App
+  * NavBar
+  * (Main component)
+  * Footer
+
+### Main component (logged out)
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `NewUserForm`
+
+### Main component (logged in)
+* `/`
+  * ``
