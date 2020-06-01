@@ -13,17 +13,18 @@ Robin's Jacket, (a clone of Robinhood Markets), is a financial services app that
 * Logged in users can view their own portfolios
 * Users can search for stocks and get market quotes
 
-### 4. Portfolio Focus (06-08-2020)
-* Logged in users can buy/sell
+### 4. Portfolio/Dashboard Focus (06-08-2020)
+* Logged in users can buy/sell stocks
 * Logged in users can view their portfolios
+* Improve homepage views
+* Improve logged in portfolio views
 
 ### 5. Watchlist Focus (06-09-2020)
 * Logged in users can view their watched stocks
 * Logged in users can buy their watched stocks
 
-### 6. Dashboard & (06-10-2020)
-* Improve homepage views
-* Improve logged in portfolio views
+### 6. Asset/Stock Search (06-10-2020)
+* Add search functionality
 
 ### 7. Production README (06-12-2020)
 
