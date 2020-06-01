@@ -18,6 +18,7 @@
 |--------------	|---------	|--------------------------------	|
 | id 	 	| integer 	| not null, unique, (auto index) 	|
 | user_id      	| integer 	| not null, index                	|
+| stock_amt    	| integer 	| not null                       	|
 
 ***
 
@@ -31,13 +32,14 @@
 
 ***
 
-## PortoflioStocks Table
+## StocksToPortfolioOrWatchList Table
 
 | Column Name  	| Type    	| Validations                    	|
 |--------------	|---------	|--------------------------------	|
 | id 	     	| integer 	| not null, unique, (auto index) 	|
 | stock_id   	| string  	| not null, index                	|
-| portfolio_id 	| string  	| not null, index                	|
+| portfolio_id 	| integer  	| not null, index                	|
+| watchlist_id 	| integer  	| not null, index                	|
 
 ***
 
@@ -61,4 +63,3 @@
 |--------------	|---------	|------------------------	|
 | id 	 	| integer 	| not null, unique, (auto index)|
 | user_id      	| integer 	| not null, index        	|
-| stock_id     	| integer 	| not null               	|
