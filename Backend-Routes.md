@@ -17,11 +17,6 @@
 * `PATCH /api/stocks/:id` - adds/subtracts previously owned stock on user's list
 * `DELETE /api/stocks/:id` - removes (if sell out) stock owned by user
 
-### watchlist
-* `GET /api/watchlist` - returns stocks "watched"
-* `POST /api/watchlist/:id` - adds selected stock to watchlist
-* `DELETE /api/watchlist/:id` - removes selected stock from watchlist
-
 ### transactions
 * `GET /api/transactions` - returns list of user's transactions (may be filtered for the past 30 days)
 * `POST /api/transactions/:id` - adds buy/sell transactions
