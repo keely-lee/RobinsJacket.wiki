@@ -66,14 +66,7 @@
     },
   }
   ui: {
-    loading: true/false,
-    smart-tabs: { 
-      current: 1,
-      tabs: {
-        1: { Learn: "Learn as you grow" },
-        2: { Manage: "Manage your portfolio" },
-        3: { Customize: "Keep tabs on your money" },
-      }
+    modal: open/close,
     }
   },
   errors: {
