@@ -25,5 +25,5 @@
 
 Note: 
 * Users does not need a GET route
-* Watchlist does not need a show view, it will render `api/stocks/show` view
+* Watchlist does not need a route
 * Users' portfolios will be rendered via the /api/users/stock/ route
